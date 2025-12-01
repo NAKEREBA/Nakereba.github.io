@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NAKEREBA NARIMASEN TSUKURIMASU PEDIDO SUSHI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <style>
+    /* Custom non-tailwind styles for animated background */
+    .sky {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      overflow: hidden;
+    }
+    .cloud {
+      position: absolute;
+      background: white;
+      border-radius: 100px;
+      opacity: 0.8;
+    }
+    .cloud::before,
+    .cloud::after {
+      content: '';
+      position: absolute;
+      background: white;
+      border-radius: 100px;
+    }
+    .cloud1 { width: 100px; height: 40px; top: 20%; animation: float 60s linear infinite; }
+    .cloud1::before { width: 50px; height: 50px; top: -25px; left: 10px; }
+    .cloud1::after { width: 60px; height: 40px; top: -15px; right: 10px; }
+    .cloud2 { width: 80px; height: 35px; top: 40%; animation: float 50s linear infinite; animation-delay: -10s; }
+    .cloud2::before { width: 40px; height: 40px; top: -20px; left: 15px; }
+    .cloud2::after { width: 50px; height: 35px; top: -10px; right: 15px; }
+    .cloud3 { width: 120px; height: 45px; top: 60%; animation: float 70s linear infinite; animation-delay: -20s; }
+    .cloud3::before { width: 60px; height: 60px; top: -30px; left: 20px; }
+    .cloud3::after { width: 70px; height: 45px; top: -20px; right: 20px; }
+    .cloud4 { width: 90px; height: 38px; top: 80%; animation: float 55s linear infinite; animation-delay: -35s; }
+    .cloud4::before { width: 45px; height: 45px; top: -22px; left: 12px; }
+    .cloud4::after { width: 55px; height: 38px; top: -12px; right: 12px; }
+    .cloud5 { width: 110px; height: 42px; top: 10%; animation: float 65s linear infinite; animation-delay: -50s; }
+    .cloud5::before { width: 55px; height: 55px; top: -27px; left: 18px; }
+    .cloud5::after { width: 65px; height: 42px; top: -17px; right: 18px; }
+    @keyframes float {
+      0% { transform: translateX(-200px); }
+      100% { transform: translateX(calc(100vw + 200px)); }
+    }
+    .sun {
+      position: fixed;
+      top: 50px;
+      right: 100px;
+      width: 80px;
+      height: 80px;
+      background: #FFD700;
+      border-radius: 8px;
+      z-index: -1;
+      animation: pulse 4s ease-in-out infinite;
+    }
+     @media (max-width: 768px) {
+      .sun {
+        width: 50px;
+        height: 50px;
+        top: 20px;
+        right: 20px;
+      }
+    }
+    @keyframes pulse {
+      0%, 100% {
+        box-shadow: 0 0 0 8px #FFD700, 0 0 0 16px #FFA500, 0 0 40px #FFD700;
+      }
+      50% {
+        box-shadow: 0 0 0 8px #FFD700, 0 0 0 16px #FFA500, 0 0 60px #FFD700;
+      }
+    }
+    input, select, textarea {
+      -webkit-user-select: auto;
+      user-select: auto;
+    }
+  </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-gradient-to-b from-[#87CEEB] via-[#98D8E8] to-[#B0E0E6] font-['Press_Start_2P',_cursive] text-white p-2.5 md:p-5 flex justify-center min-h-screen overflow-x-hidden">
+  <div class="sky">
+    <div class="cloud cloud1"></div>
+    <div class="cloud cloud2"></div>
+    <div class="cloud cloud3"></div>
+    <div class="cloud cloud4"></div>
+    <div class="cloud cloud5"></div>
+  </div>
+  <div class="sun"></div>
+  <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>

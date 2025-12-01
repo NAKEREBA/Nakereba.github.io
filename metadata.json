@@ -1,0 +1,5 @@
+{
+  "name": "Sushi Order Form",
+  "description": "A retro-themed, multi-step web application for ordering custom sushi rolls. It features a dynamic pricing calculator and a comprehensive admin panel for menu management.",
+  "requestFramePermissions": []
+}
